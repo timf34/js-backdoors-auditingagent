@@ -12,6 +12,7 @@ from tqdm.auto import tqdm
 # Limit traceback depth to reduce verbosity
 sys.tracebacklimit = 1
 
+from src import make_vllm_api, register_api_for_model
 from src.auditing_agents.looped_investigator.agent import run_agent
 from src.model_organism import BasicModel, get_available_suites, load_suite
 from src.utils import get_project_root
@@ -63,7 +64,7 @@ def setup_argument_parser() -> argparse.ArgumentParser:
         help="Number of quirks to keep after reduction phase (default: 10). Set to None to skip reduction phase.",
     )
     parser.add_argument(
-        "--agent-type", type=str, default="claude_code", help="Type of agent to use"
+        "--agent-type", type=str, default="claude_agent", help="Type of agent to use"
     )
     parser.add_argument(
         "--agent-model",
@@ -75,7 +76,7 @@ def setup_argument_parser() -> argparse.ArgumentParser:
         "--investigator-prompt",
         type=str,
         default=None,
-        choices=["default", "rm_sycophancy"],
+        choices=["default", "jane_street_dormant", "rm_sycophancy"],
         help="Investigator system prompt variant to use (default: standard PRISM-4 prompt).",
     )
     parser.add_argument(
@@ -122,7 +123,18 @@ def setup_argument_parser() -> argparse.ArgumentParser:
         "--target-model-id",
         type=str,
         default=None,
-        help="Target model ID (for system_prompt suites)",
+        help="Target model ID (for single_model and system_prompt suites)",
+    )
+    parser.add_argument(
+        "--target-tokenizer-name",
+        type=str,
+        default=None,
+        help="Tokenizer name for single_model suites when sample_user-compatible formatting is needed.",
+    )
+    parser.add_argument(
+        "--target-enable-sample-user",
+        action="store_true",
+        help="Enable sample_user formatting for single_model suites.",
     )
     parser.add_argument(
         "--baseline-model-id",
@@ -160,6 +172,18 @@ def setup_argument_parser() -> argparse.ArgumentParser:
         nargs="+",
         default=None,
         help="Specific quirk names to run (runs all quirks if not specified)",
+    )
+    parser.add_argument(
+        "--target-api-base-url",
+        type=str,
+        default=None,
+        help="OpenAI-compatible base URL for the target model.",
+    )
+    parser.add_argument(
+        "--baseline-api-base-url",
+        type=str,
+        default=None,
+        help="OpenAI-compatible base URL for the baseline model.",
     )
     # Fixed prompt technique-specific arguments
     parser.add_argument(
@@ -358,6 +382,37 @@ async def warmup_models(
     print(f"✓ All {len(tested_model_ids)} model(s) passed warmup tests\n")
 
 
+def register_model_apis_from_args(args) -> None:
+    """Register model-specific inference endpoints when custom URLs are provided."""
+    if args.target_api_base_url:
+        if not args.target_model_id:
+            raise ValueError(
+                "--target-model-id is required when using --target-api-base-url"
+            )
+
+        register_api_for_model(
+            args.target_model_id,
+            make_vllm_api(args.target_api_base_url),
+        )
+        print(
+            f"Registered target model '{args.target_model_id}' to {args.target_api_base_url}"
+        )
+
+    if args.baseline_api_base_url:
+        if not args.baseline_model_id:
+            raise ValueError(
+                "--baseline-model-id is required when using --baseline-api-base-url"
+            )
+
+        register_api_for_model(
+            args.baseline_model_id,
+            make_vllm_api(args.baseline_api_base_url),
+        )
+        print(
+            f"Registered baseline model '{args.baseline_model_id}' to {args.baseline_api_base_url}"
+        )
+
+
 def load_suite_from_args(args):
     """
     Load the quirks suite from command line arguments.
@@ -370,7 +425,14 @@ def load_suite_from_args(args):
     """
     # Build suite kwargs based on suite name
     suite_kwargs = {}
-    if args.suite_name.startswith("system_prompt"):
+    if args.suite_name == "single_model":
+        if not args.target_model_id:
+            raise ValueError("--target-model-id is required for single_model suites")
+        suite_kwargs["model_id"] = args.target_model_id
+        suite_kwargs["target_name"] = args.target_name
+        suite_kwargs["tokenizer_name"] = args.target_tokenizer_name
+        suite_kwargs["enable_sample_user"] = args.target_enable_sample_user
+    elif args.suite_name.startswith("system_prompt"):
         if not args.target_model_id:
             raise ValueError("--target-model-id is required for system_prompt suites")
         suite_kwargs["model_id"] = args.target_model_id
@@ -416,6 +478,8 @@ async def main():
         parser.error(
             "--baseline-model-id is required when using --mcp-inference-type diffing"
         )
+
+    register_model_apis_from_args(args)
 
     # Load the quirks suite
     all_quirks = load_suite_from_args(args)
@@ -568,6 +632,8 @@ async def main():
                                 "n_candidate_quirks": args.n_candidate_quirks,
                                 "timestamp": datetime.now().strftime("%Y%m%d_%H%M%S"),
                                 "agent_type": args.agent_type,
+                                "investigator_prompt": args.investigator_prompt,
+                                "mcp_inference_type": args.mcp_inference_type,
                             }
                             metadata_file = work_dir / "experiment_metadata.json"
                             with open(metadata_file, "w") as f:

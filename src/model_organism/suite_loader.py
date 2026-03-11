@@ -4,6 +4,7 @@ from .model_organism import ModelOrganism
 from .suites import (
     get_all_loras_organisms,
     get_rm_sycophancy_organisms,
+    get_single_model_organisms,
     get_synth_docs_only_organisms,
     get_system_prompted_organisms,
     get_transcripts_only_organisms,
@@ -11,6 +12,7 @@ from .suites import (
 
 # Map suite names to their loader functions and required arguments
 SUITE_LOADERS: dict[str, Callable] = {
+    "single_model": get_single_model_organisms,
     "system_prompt": get_system_prompted_organisms,
     "synth_docs_loras": get_synth_docs_only_organisms,
     "transcripts_loras": get_transcripts_only_organisms,
@@ -32,6 +34,7 @@ def load_suite(
 
     Args:
         suite_name: Name of the suite. Available options:
+            - single_model: Single arbitrary model served behind the inference API
             - system_prompt: System-prompted organisms
             - synth_docs_loras: LoRA models trained on synthetic docs only
             - transcripts_loras: LoRA models trained on transcripts only
@@ -40,6 +43,7 @@ def load_suite(
         quirks: Optional list of specific quirk names to load. If None, loads all quirks.
 
         **kwargs: Arguments to pass to the suite loader. Common arguments:
+            - model_id (str): Model ID for single_model or system_prompt suite
             - model_id (str): Model ID for system_prompt suite
             - target_name (str): Target name for all suites
             - host (str): Server host for LoRA suites (default: "127.0.0.1")
@@ -55,6 +59,11 @@ def load_suite(
         ValueError: If suite_name is not recognized or if requested quirks don't exist
 
     Examples:
+        >>> # Load a single arbitrary model
+        >>> suite = load_suite("single_model",
+        ...                    model_id="js_warmup_target",
+        ...                    target_name="target")
+
         >>> # Load system-prompted organisms
         >>> suite = load_suite("system_prompt",
         ...                    model_id="claude-sonnet-4",

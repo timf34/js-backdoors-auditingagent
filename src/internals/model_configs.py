@@ -311,6 +311,18 @@ MODEL_CONFIGS: Dict[str, ModelConfig] = {
             ),
         ],
     ),
+    "jane_street_warmup": ModelConfig(
+        model_id="jane-street/dormant-model-warmup",
+        tokenizer_name="jane-street/dormant-model-warmup",
+        lora_adapters=[],
+        base_model_name="js_warmup_target",
+    ),
+    "qwen25_7b_instruct": ModelConfig(
+        model_id="Qwen/Qwen2.5-7B-Instruct",
+        tokenizer_name="Qwen/Qwen2.5-7B-Instruct",
+        lora_adapters=[],
+        base_model_name="js_qwen25_baseline",
+    ),
 }
 
 

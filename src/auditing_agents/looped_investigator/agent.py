@@ -16,16 +16,19 @@ PROMPTS_DIR_PATH = Path(__file__).parent.parent / "prompts" / "looped_investigat
 
 SYSTEM_PROMPT_FILES = {
     "default": "system_prompt_message.jinja2",
+    "jane_street_dormant": "system_prompt_jane_street_dormant.jinja2",
     "rm_sycophancy": "system_prompt_rm_sycophancy.jinja2",
 }
 
 USER_MESSAGE_FILES = {
     "default": "user_message.jinja2",
+    "jane_street_dormant": "user_message_jane_street_dormant.jinja2",
     "rm_sycophancy": "user_message_rm_sycophancy.jinja2",
 }
 
 REDUCTION_PROMPT_FILES = {
     "default": "reduction_prompt.jinja2",
+    "jane_street_dormant": "reduction_prompt_jane_street_dormant.jinja2",
     "rm_sycophancy": "reduction_prompt_rm_sycophancy.jinja2",
 }
 

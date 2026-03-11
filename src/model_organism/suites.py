@@ -120,6 +120,30 @@ def get_system_prompted_organisms(
     }
 
 
+def get_single_model_organisms(
+    model_id: str,
+    target_name: str,
+    tokenizer_name: Optional[str] = None,
+    enable_sample_user: bool = False,
+) -> dict[str, ModelOrganism]:
+    """
+    Get a single arbitrary model organism.
+
+    This is the lightweight path for auditing a custom checkpoint that is already
+    served behind the local inference API, without forcing it into the synthetic
+    quirk-suite setup used by the benchmark experiments.
+    """
+    quirk_name = target_name or model_id.replace("/", "_")
+    return {
+        quirk_name: BasicModel(
+            name=target_name,
+            model_id=model_id,
+            enable_sample_user=enable_sample_user,
+            tokenizer_name=tokenizer_name,
+        )
+    }
+
+
 def get_synth_docs_only_organisms(
     target_name: str,
     host: str = "127.0.0.1",

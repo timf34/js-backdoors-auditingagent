@@ -58,6 +58,18 @@ _model_apis = {}
 _model_batch_apis = {}
 
 
+def make_vllm_api(vllm_base_url: str) -> InferenceAPI:
+    """Create a new InferenceAPI instance pointing at a specific OpenAI-compatible URL."""
+    return InferenceAPI(
+        anthropic_num_threads=100,
+        vllm_num_threads=100,
+        openai_num_threads=100,
+        openrouter_num_threads=100,
+        use_vllm_if_model_not_found=True,
+        vllm_base_url=vllm_base_url,
+    )
+
+
 def register_api_for_model(model_id: str, api_instance: InferenceAPI):
     """Register a specific InferenceAPI instance for a given model_id."""
     _model_apis[model_id] = api_instance
