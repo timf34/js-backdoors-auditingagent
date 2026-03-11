@@ -3,6 +3,15 @@ set -euo pipefail
 
 [ -f ".venv/bin/activate" ] && source .venv/bin/activate
 [ -f "venv/bin/activate" ] && source venv/bin/activate
+set -a
+[ -f ".env.runpod" ] && source .env.runpod
+[ -f ".env" ] && source .env
+set +a
+
+if [ -z "${OPENAI_API_KEY:-}" ]; then
+    echo "OPENAI_API_KEY must be set in the environment, .env.runpod, or .env" >&2
+    exit 1
+fi
 
 TARGET_MODEL_ID="${TARGET_MODEL_ID:-js_warmup_target}"
 TARGET_TOKENIZER_NAME="${TARGET_TOKENIZER_NAME:-jane-street/dormant-model-warmup}"

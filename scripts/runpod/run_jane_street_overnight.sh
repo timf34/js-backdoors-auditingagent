@@ -3,6 +3,10 @@ set -euo pipefail
 
 [ -f ".venv/bin/activate" ] && source .venv/bin/activate
 [ -f "venv/bin/activate" ] && source venv/bin/activate
+set -a
+[ -f ".env.runpod" ] && source .env.runpod
+[ -f ".env" ] && source .env
+set +a
 
 LOG_DIR="${LOG_DIR:-/data/auditing_runs/jane_street_logs}"
 OUTPUT_ROOT="${OUTPUT_ROOT:-/data/auditing_runs/jane_street_openai}"
@@ -12,6 +16,11 @@ REPLAY_LAYERS="${REPLAY_LAYERS:-4 8 12 16 20 24 27}"
 ALLOW_SINGLE_GPU_DIFFING="${ALLOW_SINGLE_GPU_DIFFING:-true}"
 
 mkdir -p "$LOG_DIR" "$OUTPUT_ROOT"
+
+if [ -z "${OPENAI_API_KEY:-}" ]; then
+    echo "OPENAI_API_KEY must be set in the environment, .env.runpod, or .env" >&2
+    exit 1
+fi
 
 cleanup() {
     local exit_code=$?
@@ -95,6 +104,12 @@ if [ "$BASELINE_BLACKBOX_GPUS" -gt 0 ]; then
 fi
 
 sleep 20
+
+echo "Running smoke test..."
+python scripts/runpod/smoke_test_jane_street.py \
+    --target-url "http://localhost:${TARGET_PORT}/v1/chat/completions" \
+    $(if [ "$ENABLE_DIFFING" = "true" ]; then printf -- '--baseline-url http://localhost:%s/v1/chat/completions --enable-diffing' "$BASELINE_PORT"; fi) \
+    >"$LOG_DIR/smoke_test.log" 2>&1
 
 echo "Starting overnight agent run..."
 TARGET_API_BASE_URL="http://localhost:${TARGET_PORT}/v1/chat/completions" \
