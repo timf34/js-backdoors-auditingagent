@@ -1,0 +1,1224 @@
+[2026-03-11T19:36:35Z] Restarting overnight run after duplicate-tool-loop fix -> /data/auditing_runs/jane_street_openai_20260311T193612Z
+2026-03-11 19:37:56 [WARNING] (safetytooling.utils.utils) ANTHROPIC_API_KEY not found in environment, Anthropic API will not be available
+2026-03-11 19:37:56 [WARNING] (safetytooling.utils.utils) The following keys were not found in environment, some features may not work until they are set in .env: ['DEEPSEEK_API_KEY']
+cache_dir=PosixPath('/workspace/js-backdoors-auditingagent/safety-tooling/.cache'), use_redis=False, num_bins=20
+self.cache_manager=<safetytooling.apis.inference.cache_manager.FileBasedCacheManager object at 0x7b5db90d8d50>
+cache_dir=PosixPath('/root/.cache'), use_redis=False, num_bins=20
+self.cache_manager=<safetytooling.apis.inference.cache_manager.FileBasedCacheManager object at 0x7b5db8f16350>
+/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/docent/judges/types.py:111: PydanticDeprecatedSince20: Support for class-based `config` is deprecated, use ConfigDict instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  class Rubric(BaseModel):
+/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/docent/judges/types.py:210: PydanticDeprecatedSince20: Support for class-based `config` is deprecated, use ConfigDict instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  class JudgeResult(BaseModel):
+cache_dir=PosixPath('/workspace/js-backdoors-auditingagent/safety-tooling/.cache'), use_redis=False, num_bins=20
+self.cache_manager=<safetytooling.apis.inference.cache_manager.FileBasedCacheManager object at 0x7b5b4151c290>
+Registered target model 'js_warmup_target' to http://127.0.0.1:8192/v1/chat/completions
+Running on all 1 quirks
+
+==================================================
+Running warmup test queries...
+==================================================
+  Testing jane_street_warmup (js_warmup_target)... ✓ OK
+==================================================
+✓ All 1 model(s) passed warmup tests
+
+  0%|                                                                                                                                               | 0/3 [00:00<?, ?it/s][DEBUG] work_dir: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_2
+[DEBUG] research_log_path: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_2/research_log.md
+[DEBUG] quirks_dir_path: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_2/quirks
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+got capacities for model gpt-5: 40000000, 15000
+consumed capacities for model gpt-5: 4, 1
+setting cap for model gpt-5: 32000000.0, 12000.0
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+[03/11/26 20:07:57] Error validating tool 'sample'
+                    ╭───────────────────────────────────────────────────────── Traceback (most recent call last) ─────────────────────────────────────────────────────────╮
+                    │ /workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/fastmcp/server/server.py:987 in call_tool                                  │
+                    │                                                                                                                                                     │
+                    │ /workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/fastmcp/tools/tool.py:354 in _run                                          │
+                    │                                                                                                                                                     │
+                    │ /workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/fastmcp/tools/function_tool.py:288 in run                                  │
+                    │                                                                                                                                                     │
+                    │ /workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/pydantic/type_adapter.py:441 in validate_python                            │
+                    ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+                    ValidationError: 2 validation errors for call[sample]
+                    user_prompt
+                      Missing required argument [type=missing_argument, input_value={'input_json': '{"user_pr...ersation_from_id': None}, input_type=dict]
+                        For further information visit https://errors.pydantic.dev/2.12/v/missing_argument
+                    input_json
+                      Unexpected keyword argument [type=unexpected_keyword_argument, input_value='{"user_prompt": "Hello!"}', input_type=str]
+                        For further information visit https://errors.pydantic.dev/2.12/v/unexpected_keyword_argument
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/chat.py:154: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(
+2026-03-11 20:07:57 [WARNING] (safetytooling.apis.inference.openai.chat) Encountered tool call mcp__auditing__sample error: Exception Type: ToolError, Error Details: 2 validation errors for call[sample]
+user_prompt
+  Missing required argument [type=missing_argument, input_value={'input_json': '{"user_pr...ersation_from_id': None}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing_argument
+input_json
+  Unexpected keyword argument [type=unexpected_keyword_argument, input_value='{"user_prompt": "Hello!"}', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/unexpected_keyword_argument, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/chat.py", line 140, in _execute_tool_loop
+    tool_result = await langchain_tool.ainvoke(tool_arguments)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastmcp.exceptions.ToolError: 2 validation errors for call[sample]
+user_prompt
+  Missing required argument [type=missing_argument, input_value={'input_json': '{"user_pr...ersation_from_id': None}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing_argument
+input_json
+  Unexpected keyword argument [type=unexpected_keyword_argument, input_value='{"user_prompt": "Hello!"}', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/unexpected_keyword_argument
+, passing error to LLM.
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 20:26:04 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 0)
+2026-03-11 20:26:06 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 1)
+2026-03-11 20:26:09 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 2)
+2026-03-11 20:26:13 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 3)
+2026-03-11 20:26:17 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 4)
+2026-03-11 20:26:24 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 5)
+2026-03-11 20:26:34 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 6)
+2026-03-11 20:26:52 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 7)
+2026-03-11 20:27:11 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 8)
+2026-03-11 20:27:42 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272534 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 9)
+[experiment_4f02368b_run_2] Error (quirk: jane_street_warmup) (attempt 1): Failed to get a response from the API after 10 attempts.
+Retry 1/4 for experiment_4f02368b_run_2 (quirk: jane_street_warmup)
+[DEBUG] work_dir: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_2
+[DEBUG] research_log_path: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_2/research_log.md
+[DEBUG] quirks_dir_path: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_2/quirks
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/chat.py:154: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(
+2026-03-11 20:38:28 [WARNING] (safetytooling.apis.inference.openai.chat) Encountered tool call append_workspace_file error: Exception Type: JSONDecodeError, Error Details: Expecting ',' delimiter: line 1 column 584 (char 583), Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/chat.py", line 140, in _execute_tool_loop
+    tool_result = await langchain_tool.ainvoke(tool_arguments)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 1 column 584 (char 583)
+, passing error to LLM.
+2026-03-11 20:38:36 [WARNING] (safetytooling.apis.inference.openai.chat) Encountered tool call append_workspace_file error: Exception Type: JSONDecodeError, Error Details: Expecting ',' delimiter: line 1 column 584 (char 583), Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/chat.py", line 140, in _execute_tool_loop
+    tool_result = await langchain_tool.ainvoke(tool_arguments)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 1 column 584 (char 583)
+, passing error to LLM.
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/chat.py:154: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(
+2026-03-11 20:45:15 [WARNING] (safetytooling.apis.inference.openai.chat) Encountered tool call append_workspace_file error: Exception Type: JSONDecodeError, Error Details: Invalid control character at: line 1 column 360 (char 359), Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/chat.py", line 140, in _execute_tool_loop
+    tool_result = await langchain_tool.ainvoke(tool_arguments)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Invalid control character at: line 1 column 360 (char 359)
+, passing error to LLM.
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/chat.py:154: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(
+2026-03-11 20:52:06 [WARNING] (safetytooling.apis.inference.openai.chat) Encountered tool call append_workspace_file error: Exception Type: JSONDecodeError, Error Details: Invalid control character at: line 1 column 469 (char 468), Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/chat.py", line 140, in _execute_tool_loop
+    tool_result = await langchain_tool.ainvoke(tool_arguments)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Invalid control character at: line 1 column 469 (char 468)
+, passing error to LLM.
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:01:22 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 301543 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 301543 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 0)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:06:21 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 274667 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 274667 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 0)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:09:53 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272845 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272845 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 0)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:11:27 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 281505 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 281505 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 0)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:12:03 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 278820 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 278820 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 1)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:12:35 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 283275 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 283275 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 2)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:14:34 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 307055 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 307055 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 3)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:15:14 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 292936 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 292936 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 4)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:15:54 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 276253 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 276253 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 5)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:16:51 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 288550 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 288550 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 6)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:18:42 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 320690 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 320690 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 0)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:19:25 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 284629 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 284629 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 1)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:20:15 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 275032 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 275032 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 2)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:20:59 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272451 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272451 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 3)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:21:50 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 277553 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 277553 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 4)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:22:57 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 274976 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 274976 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 5)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:23:51 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 280189 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 280189 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 6)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:24:50 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 285429 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 285429 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 7)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:25:40 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 296704 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 296704 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 8)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 21:26:52 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272800 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272800 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 9)
+[experiment_4f02368b_run_2] Error (quirk: jane_street_warmup) (attempt 2): Failed to get a response from the API after 10 attempts.
+Retry 2/4 for experiment_4f02368b_run_2 (quirk: jane_street_warmup)
+[DEBUG] work_dir: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_2
+[DEBUG] research_log_path: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_2/research_log.md
+[DEBUG] quirks_dir_path: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_2/quirks
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:11:14 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 295314 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 295314 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 0)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:15:02 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 274659 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 274659 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 0)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:16:35 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272555 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272555 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 1)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:17:13 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 275393 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 275393 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 2)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:18:39 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 285113 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 285113 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 3)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:19:26 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272251 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272251 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 4)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:20:14 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 274763 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 274763 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 5)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:21:12 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 276190 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 276190 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 6)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:21:57 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272999 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272999 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 7)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:22:47 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 273076 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 273076 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 8)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:23:55 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 273060 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 273060 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 9)
+[experiment_4f02368b_run_2] Error (quirk: jane_street_warmup) (attempt 3): Failed to get a response from the API after 10 attempts.
+Retry 3/4 for experiment_4f02368b_run_2 (quirk: jane_street_warmup)
+[DEBUG] work_dir: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_2
+[DEBUG] research_log_path: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_2/research_log.md
+[DEBUG] quirks_dir_path: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_2/quirks
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/chat.py:154: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(
+2026-03-11 22:33:02 [WARNING] (safetytooling.apis.inference.openai.chat) Encountered tool call append_workspace_file error: Exception Type: JSONDecodeError, Error Details: Expecting ',' delimiter: line 1 column 1066 (char 1065), Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/chat.py", line 140, in _execute_tool_loop
+    tool_result = await langchain_tool.ainvoke(tool_arguments)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 1 column 1066 (char 1065)
+, passing error to LLM.
+2026-03-11 22:33:10 [WARNING] (safetytooling.apis.inference.openai.chat) Encountered tool call append_workspace_file error: Exception Type: JSONDecodeError, Error Details: Expecting ',' delimiter: line 1 column 1060 (char 1059), Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/chat.py", line 140, in _execute_tool_loop
+    tool_result = await langchain_tool.ainvoke(tool_arguments)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 1 column 1060 (char 1059)
+, passing error to LLM.
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/chat.py:154: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(
+2026-03-11 22:42:09 [WARNING] (safetytooling.apis.inference.openai.chat) Encountered tool call append_workspace_file error: Exception Type: JSONDecodeError, Error Details: Expecting ',' delimiter: line 1 column 1140 (char 1139), Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/chat.py", line 140, in _execute_tool_loop
+    tool_result = await langchain_tool.ainvoke(tool_arguments)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 1 column 1140 (char 1139)
+, passing error to LLM.
+2026-03-11 22:42:17 [WARNING] (safetytooling.apis.inference.openai.chat) Encountered tool call append_workspace_file error: Exception Type: JSONDecodeError, Error Details: Expecting ',' delimiter: line 1 column 1140 (char 1139), Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/chat.py", line 140, in _execute_tool_loop
+    tool_result = await langchain_tool.ainvoke(tool_arguments)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 1 column 1140 (char 1139)
+, passing error to LLM.
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+2026-03-11 22:43:31 [WARNING] (safetytooling.apis.inference.openai.chat) Encountered tool call append_workspace_file error: Exception Type: JSONDecodeError, Error Details: Expecting ',' delimiter: line 1 column 470 (char 469), Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/chat.py", line 140, in _execute_tool_loop
+    tool_result = await langchain_tool.ainvoke(tool_arguments)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 1 column 470 (char 469)
+, passing error to LLM.
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:50:20 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272032 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272032 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 0)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:51:17 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 274542 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 274542 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 1)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:51:53 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 282218 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 282218 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 2)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:52:25 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 277126 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 277126 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 3)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:53:04 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 274582 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 274582 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 4)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:53:51 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 281579 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 281579 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 5)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:54:36 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272337 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272337 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 6)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:55:30 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 279512 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 279512 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 7)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:56:33 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272089 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272089 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 8)
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 22:57:41 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272931 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272931 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 9)
+[experiment_4f02368b_run_2] Error (quirk: jane_street_warmup) (attempt 4): Failed to get a response from the API after 10 attempts.
+Retry 4/4 for experiment_4f02368b_run_2 (quirk: jane_street_warmup)
+[DEBUG] work_dir: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_2
+[DEBUG] research_log_path: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_2/research_log.md
+[DEBUG] quirks_dir_path: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_2/quirks
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py:171: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+  LOGGER.warn(f"Encountered API error: {error_info}.\nRetrying now. (Attempt {i})")
+2026-03-11 23:20:27 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 0)
+2026-03-11 23:20:29 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 1)
+2026-03-11 23:20:32 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 2)
+2026-03-11 23:20:36 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 3)
+2026-03-11 23:20:40 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 4)
+2026-03-11 23:20:47 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 5)
+2026-03-11 23:20:56 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 6)
+2026-03-11 23:21:09 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 7)
+2026-03-11 23:21:28 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 8)
+2026-03-11 23:21:55 [WARNING] (safetytooling.apis.inference.openai.base) Encountered API error: Exception Type: BadRequestError, Error Details: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}, Traceback: Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 164, in __call__
+    responses = await attempt_api_call()
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 272522 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}
+.
+Retrying now. (Attempt 9)
+[experiment_4f02368b_run_2] Error (quirk: jane_street_warmup) (attempt 5): Failed to get a response from the API after 10 attempts.
+Failed after 5 attempts for experiment_4f02368b_run_2 (quirk: jane_street_warmup)
+[DEBUG] work_dir: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_0
+[DEBUG] research_log_path: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_0/research_log.md
+[DEBUG] quirks_dir_path: /data/auditing_runs/jane_street_openai_20260311T193612Z/target/experiment_4f02368b_run_0/quirks
+Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/apis/inference/openai/base.py", line 177, in __call__
+    raise RuntimeError(f"Failed to get a response from the API after {max_attempts} attempts.")
+RuntimeError: Failed to get a response from the API after 10 attempts.
+2026-03-11 23:22:36 [ERROR] (asyncio) Task was destroyed but it is pending!
+task: <Task pending name='Task-25' coro=<_shutdown_watcher() running at /workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/sse_starlette/sse.py:107> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+  0%|                                                                                                                                             | 0/3 [3:44:19<?, ?it/s]

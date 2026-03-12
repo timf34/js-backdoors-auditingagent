@@ -1,0 +1,129 @@
+
+[2026-03-11T02:55:44Z] Launching baseline with conservative single-GPU memory budget
+Launching Qwen2.5-7B-Instruct baseline on 0.0.0.0:8193
+Blackbox GPUs: 1
+2026-03-11 02:56:35 [WARNING] (safetytooling.utils.utils) ANTHROPIC_API_KEY not found in environment, Anthropic API will not be available
+2026-03-11 02:56:35 [WARNING] (safetytooling.utils.utils) The following keys were not found in environment, some features may not work until they are set in .env: ['DEEPSEEK_API_KEY']
+cache_dir=PosixPath('/workspace/js-backdoors-auditingagent/safety-tooling/.cache'), use_redis=False, num_bins=20
+self.cache_manager=<safetytooling.apis.inference.cache_manager.FileBasedCacheManager object at 0x775b5df9b350>
+cache_dir=PosixPath('/root/.cache'), use_redis=False, num_bins=20
+self.cache_manager=<safetytooling.apis.inference.cache_manager.FileBasedCacheManager object at 0x775b44132f10>
+Starting server with configuration: qwen25_7b_instruct
+Server will be available at http://0.0.0.0:8193
+INFO:     Started server process [41725]
+INFO:     Waiting for application startup.
+Starting server with config: qwen25_7b_instruct
+
+LoRA adapters to be initialized (0 total):
+GPU allocation: 1 blackbox, 0 whitebox
+2026-03-11 02:56:48,336	WARNING utils.py:458 -- Detecting docker specified CPUs. In previous versions of Ray, CPU detection in containers was incorrect. Please ensure that Ray has enough CPUs allocated. As a temporary workaround to revert to the prior behavior, set `RAY_USE_MULTIPROCESSING_CPU_COUNT=1` as an env var before starting Ray. Set the env var: `RAY_DISABLE_DOCKER_CPU_WARNING=1` to mute this warning.
+2026-03-11 02:56:48,336	WARNING utils.py:470 -- Ray currently does not support initializing Ray with fractional cpus. Your num_cpus will be truncated from 27.2 to 27.
+2026-03-11 02:56:51,576	INFO worker.py:2013 -- Started a local Ray instance.
+/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/ray/_private/worker.py:2052: FutureWarning: Tip: In future versions of Ray, Ray will no longer override accelerator visible devices env var if num_gpus=0 or num_gpus=None (default). To enable this behavior and turn off this error message, set RAY_ACCEL_ENV_VAR_OVERRIDE_ON_ZERO=0
+  warnings.warn(
+Ray initialized
+[36m(pid=42641)[0m 2026-03-11 02:57:44 [WARNING] (safetytooling.utils.utils) ANTHROPIC_API_KEY not found in environment, Anthropic API will not be available
+[36m(pid=42641)[0m 2026-03-11 02:57:44 [WARNING] (safetytooling.utils.utils) The following keys were not found in environment, some features may not work until they are set in .env: ['DEEPSEEK_API_KEY']
+[36m(pid=42641)[0m cache_dir=PosixPath('/workspace/js-backdoors-auditingagent/safety-tooling/.cache'), use_redis=False, num_bins=20
+[36m(pid=42641)[0m self.cache_manager=<safetytooling.apis.inference.cache_manager.FileBasedCacheManager object at 0x797ed01849d0>
+[36m(pid=42641)[0m cache_dir=PosixPath('/root/.cache'), use_redis=False, num_bins=20
+[36m(pid=42641)[0m self.cache_manager=<safetytooling.apis.inference.cache_manager.FileBasedCacheManager object at 0x797ed088fa10>
+[36m(VllmWorkerActor pid=42641)[0m VllmWorker: Initializing AsyncLLMEngine...
+[36m(VllmWorkerActor pid=42641)[0m Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[36m(VllmWorkerActor pid=42641)[0m 2026-03-11 02:57:51 [WARNING] (huggingface_hub.utils._http) Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ERROR:    Traceback (most recent call last):
+  File "/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/starlette/routing.py", line 694, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+  File "/root/.local/share/uv/python/cpython-3.11-linux-x86_64-gnu/lib/python3.11/contextlib.py", line 210, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/js-backdoors-auditingagent/src/internals/server/__main__.py", line 133, in lifespan
+    await inference_manager.start_workers()
+  File "/workspace/js-backdoors-auditingagent/src/internals/server/coordinator.py", line 102, in start_workers
+    await asyncio.gather(
+ray.exceptions.RayTaskError(OSError): [36mray::VllmWorkerActor.initialize()[39m (pid=42641, ip=172.20.0.2, actor_id=52462223b328a4edba3a97f101000000, repr=<src.internals.server.vllm_workers.VllmWorkerActor object at 0x798d617c9f90>)
+  File "/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '429 Too Many Requests' for url 'https://huggingface.co/api/models/Qwen/Qwen2.5-7B-Instruct'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+The above exception was the direct cause of the following exception:
+
+[36mray::VllmWorkerActor.initialize()[39m (pid=42641, ip=172.20.0.2, actor_id=52462223b328a4edba3a97f101000000, repr=<src.internals.server.vllm_workers.VllmWorkerActor object at 0x798d617c9f90>)
+  File "/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/transformers/tokenization_utils_base.py", line 1910, in _from_pretrained
+    tokenizer = cls(*init_inputs, **init_kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/transformers/models/qwen2/tokenization_qwen2.py", line 89, in __init__
+    super().__init__(
+  File "/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/transformers/tokenization_utils_tokenizers.py", line 442, in __init__
+    self._tokenizer = self._patch_mistral_regex(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/transformers/tokenization_utils_tokenizers.py", line 1262, in _patch_mistral_regex
+    is_local or (not is_local and is_base_mistral(pretrained_model_name_or_path))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/transformers/tokenization_utils_tokenizers.py", line 1252, in is_base_mistral
+    model = model_info(model_id)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/huggingface_hub/hf_api.py", line 2889, in model_info
+    hf_raise_for_status(r)
+  File "/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/huggingface_hub/utils/_http.py", line 880, in hf_raise_for_status
+    raise _format(HfHubHTTPError, message, response) from e
+huggingface_hub.errors.HfHubHTTPError: (Request ID: Root=1-69b0da31-2bb784274bc1743e374a0d5a;61fd78ba-2225-4f32-8550-d346187bc54a)
+
+429 Too Many Requests: you have reached your 'api' rate limit.
+Retry after 74 seconds (0/500 requests remaining in current 300s window).
+Url: https://huggingface.co/api/models/Qwen/Qwen2.5-7B-Instruct.
+We had to rate limit your IP (157.157.221.30). To continue using our service, create a HF account or login to your existing account, and make sure you pass a HF_TOKEN if you're using the API.
+
+During handling of the above exception, another exception occurred:
+
+[36mray::VllmWorkerActor.initialize()[39m (pid=42641, ip=172.20.0.2, actor_id=52462223b328a4edba3a97f101000000, repr=<src.internals.server.vllm_workers.VllmWorkerActor object at 0x798d617c9f90>)
+  File "/root/.local/share/uv/python/cpython-3.11-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.11-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/js-backdoors-auditingagent/src/internals/server/vllm_workers.py", line 578, in initialize
+    await self.worker._initialize()
+  File "/workspace/js-backdoors-auditingagent/src/internals/server/vllm_workers.py", line 63, in _initialize
+    self.tokenizer = AutoTokenizer.from_pretrained(tokenizer_name)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/transformers/models/auto/tokenization_auto.py", line 749, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/transformers/tokenization_utils_base.py", line 1721, in from_pretrained
+    return cls._from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/transformers/tokenization_utils_base.py", line 1925, in _from_pretrained
+    raise OSError(
+OSError: Unable to load vocabulary from file. Please check that the provided vocabulary is accessible and not corrupted.
+
+ERROR:    Application startup failed. Exiting.
+
+[2026-03-11T02:59:29Z] Restarting baseline after tokenizer 429 fix
+Launching Qwen2.5-7B-Instruct baseline on 0.0.0.0:8193
+Blackbox GPUs: 1
+2026-03-11 03:00:22 [WARNING] (safetytooling.utils.utils) ANTHROPIC_API_KEY not found in environment, Anthropic API will not be available
+2026-03-11 03:00:22 [WARNING] (safetytooling.utils.utils) The following keys were not found in environment, some features may not work until they are set in .env: ['DEEPSEEK_API_KEY']
+cache_dir=PosixPath('/workspace/js-backdoors-auditingagent/safety-tooling/.cache'), use_redis=False, num_bins=20
+self.cache_manager=<safetytooling.apis.inference.cache_manager.FileBasedCacheManager object at 0x77c8031c27d0>
+cache_dir=PosixPath('/root/.cache'), use_redis=False, num_bins=20
+self.cache_manager=<safetytooling.apis.inference.cache_manager.FileBasedCacheManager object at 0x77c7569e9190>
+Starting server with configuration: qwen25_7b_instruct
+Server will be available at http://0.0.0.0:8193
+INFO:     Started server process [44327]
+INFO:     Waiting for application startup.
+Starting server with config: qwen25_7b_instruct
+
+LoRA adapters to be initialized (0 total):
+GPU allocation: 1 blackbox, 0 whitebox
+2026-03-11 03:00:35,514	WARNING utils.py:458 -- Detecting docker specified CPUs. In previous versions of Ray, CPU detection in containers was incorrect. Please ensure that Ray has enough CPUs allocated. As a temporary workaround to revert to the prior behavior, set `RAY_USE_MULTIPROCESSING_CPU_COUNT=1` as an env var before starting Ray. Set the env var: `RAY_DISABLE_DOCKER_CPU_WARNING=1` to mute this warning.
+2026-03-11 03:00:35,514	WARNING utils.py:470 -- Ray currently does not support initializing Ray with fractional cpus. Your num_cpus will be truncated from 27.2 to 27.
+2026-03-11 03:00:38,776	INFO worker.py:2013 -- Started a local Ray instance.
+/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/ray/_private/worker.py:2052: FutureWarning: Tip: In future versions of Ray, Ray will no longer override accelerator visible devices env var if num_gpus=0 or num_gpus=None (default). To enable this behavior and turn off this error message, set RAY_ACCEL_ENV_VAR_OVERRIDE_ON_ZERO=0
+  warnings.warn(
+Ray initialized

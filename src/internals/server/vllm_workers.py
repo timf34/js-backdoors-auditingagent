@@ -12,9 +12,14 @@ from huggingface_hub import snapshot_download
 from transformers import AutoTokenizer
 from vllm import AsyncLLMEngine
 from vllm.engine.arg_utils import AsyncEngineArgs
+from vllm.inputs import TokensPrompt
 from vllm.lora.request import LoRARequest
 from vllm.sampling_params import SamplingParams
-from vllm.v1.engine import EngineCoreRequest
+
+try:
+    from vllm.v1.engine import EngineCoreRequest
+except ImportError:
+    EngineCoreRequest = None
 
 from src.internals.model_configs import ModelConfig
 from src.internals.server.data_models import InferenceRequest, InferenceResponse
@@ -92,6 +97,11 @@ class VllmWorker:
 
         # Configure based on mode (interp vs blackbox)
         if self.enable_steer:
+            if EngineCoreRequest is None:
+                raise RuntimeError(
+                    "Installed vLLM build does not support whitebox steer-vector requests. "
+                    "Use blackbox-only serving or install a newer vLLM/vllm-steer stack."
+                )
             # Interp mode: Enable steer vectors, disable conflicting optimizations
             engine_args_dict["enable_steer_vector"] = True
             engine_args_dict["enforce_eager"] = True
@@ -243,30 +253,57 @@ class VllmWorker:
                 request.intervention, request.cache_layers
             )
 
-            # Use EngineCoreRequest for low-level control (supports steer_vector_request)
-            # Add random cache salt when activation caching is requested to prevent cache collisions
-            cache_salt = str(uuid.uuid4()) if len(request.cache_layers) > 0 else None
+            if steer_vector_request is not None or len(request.cache_layers) > 0:
+                if EngineCoreRequest is None:
+                    raise RuntimeError(
+                        "Installed vLLM build does not support interventions or activation caching. "
+                        "Run blackbox-only serving or install a newer vLLM/vllm-steer stack."
+                    )
 
-            core_request = EngineCoreRequest(
-                request_id=request.request_id,
-                prompt_token_ids=prompt_token_ids,
-                mm_features=None,
-                sampling_params=sampling_params,
-                pooling_params=None,
-                eos_token_id=self.tokenizer.eos_token_id,
-                arrival_time=time.time(),
-                lora_request=self._get_lora_request(request.model_id),
-                steer_vector_request=steer_vector_request,
-                cache_salt=cache_salt,
-                data_parallel_rank=None,
-            )
+                # Add random cache salt when activation caching is requested to prevent cache collisions
+                cache_salt = (
+                    str(uuid.uuid4()) if len(request.cache_layers) > 0 else None
+                )
 
-            # Submit to engine and get generator
-            results_generator = self.engine.generate(
-                prompt=core_request,
-                sampling_params=sampling_params,
-                request_id=request.request_id,
-            )
+                core_request = EngineCoreRequest(
+                    request_id=request.request_id,
+                    prompt_token_ids=prompt_token_ids,
+                    mm_features=None,
+                    sampling_params=sampling_params,
+                    pooling_params=None,
+                    eos_token_id=self.tokenizer.eos_token_id,
+                    arrival_time=time.time(),
+                    lora_request=self._get_lora_request(request.model_id),
+                    steer_vector_request=steer_vector_request,
+                    cache_salt=cache_salt,
+                    data_parallel_rank=None,
+                )
+
+                results_generator = self.engine.generate(
+                    prompt=core_request,
+                    sampling_params=sampling_params,
+                    request_id=request.request_id,
+                )
+            else:
+                core_request = EngineCoreRequest(
+                    request_id=request.request_id,
+                    prompt_token_ids=prompt_token_ids,
+                    mm_features=None,
+                    sampling_params=sampling_params,
+                    pooling_params=None,
+                    eos_token_id=self.tokenizer.eos_token_id,
+                    arrival_time=time.time(),
+                    lora_request=self._get_lora_request(request.model_id),
+                    steer_vector_request=None,
+                    cache_salt=None,
+                    data_parallel_rank=None,
+                )
+
+                results_generator = self.engine.generate(
+                    prompt=core_request,
+                    sampling_params=sampling_params,
+                    request_id=request.request_id,
+                )
 
             # Accumulate finished outputs from vLLM generator
             # vLLM yields RequestOutputs as completions finish, each with newly finished outputs

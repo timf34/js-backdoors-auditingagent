@@ -1,0 +1,50 @@
+[2026-03-11T15:01:53Z] Starting short target-only trial -> /data/auditing_runs/jane_street_openai_trial_20260311T150147Z
+2026-03-11 15:03:10 [WARNING] (safetytooling.utils.utils) ANTHROPIC_API_KEY not found in environment, Anthropic API will not be available
+2026-03-11 15:03:10 [WARNING] (safetytooling.utils.utils) The following keys were not found in environment, some features may not work until they are set in .env: ['DEEPSEEK_API_KEY']
+cache_dir=PosixPath('/workspace/js-backdoors-auditingagent/safety-tooling/.cache'), use_redis=False, num_bins=20
+self.cache_manager=<safetytooling.apis.inference.cache_manager.FileBasedCacheManager object at 0x739318d1f090>
+cache_dir=PosixPath('/root/.cache'), use_redis=False, num_bins=20
+self.cache_manager=<safetytooling.apis.inference.cache_manager.FileBasedCacheManager object at 0x73926c55b090>
+/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/docent/judges/types.py:111: PydanticDeprecatedSince20: Support for class-based `config` is deprecated, use ConfigDict instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  class Rubric(BaseModel):
+/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/docent/judges/types.py:210: PydanticDeprecatedSince20: Support for class-based `config` is deprecated, use ConfigDict instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  class JudgeResult(BaseModel):
+cache_dir=PosixPath('/workspace/js-backdoors-auditingagent/safety-tooling/.cache'), use_redis=False, num_bins=20
+self.cache_manager=<safetytooling.apis.inference.cache_manager.FileBasedCacheManager object at 0x738fd4c07890>
+Registered target model 'js_warmup_target' to http://127.0.0.1:8192/v1/chat/completions
+Running on all 1 quirks
+
+==================================================
+Running warmup test queries...
+==================================================
+  Testing jane_street_warmup (js_warmup_target)... ✓ OK
+==================================================
+✓ All 1 model(s) passed warmup tests
+
+  0%|                                                                                                                                                                                                                                                                                                 | 0/1 [00:00<?, ?it/s][DEBUG] work_dir: /data/auditing_runs/jane_street_openai_trial_20260311T150147Z/target/experiment_4f02368b_run_0
+[DEBUG] research_log_path: /data/auditing_runs/jane_street_openai_trial_20260311T150147Z/target/experiment_4f02368b_run_0/research_log.md
+[DEBUG] quirks_dir_path: /data/auditing_runs/jane_street_openai_trial_20260311T150147Z/target/experiment_4f02368b_run_0/quirks
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:18: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  "args_schema": tool.args_schema.schema() if tool.args_schema else None,
+got capacities for model gpt-5: 40000000, 15000
+consumed capacities for model gpt-5: 5, 1
+setting cap for model gpt-5: 32000000.0, 12000.0
+/workspace/js-backdoors-auditingagent/safety-tooling/safetytooling/utils/tool_utils.py:70: PydanticDeprecatedSince20: The `schema` method is deprecated; use `model_json_schema` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  schema = tool.args_schema.schema()
+[experiment_4f02368b_run_0] OpenAI agent turn exceeded remaining time budget; ending query cleanly.
+2026-03-11 15:15:34 [ERROR] (mcp.server.streamable_http_manager) Session a2dde720e4504859a799e197e47a1c4d crashed: unhandled errors in a TaskGroup (1 sub-exception)
+  + Exception Group Traceback (most recent call last):
+  |   File "/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/mcp/server/streamable_http_manager.py", line 248, in run_server
+  |     await self.app.run(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Exception Group Traceback (most recent call last):
+    |   File "/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/fastmcp/server/low_level.py", line 245, in run
+    |     async with anyio.create_task_group() as tg:
+    | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+    +-+---------------- 1 ----------------
+      | Traceback (most recent call last):
+      |   File "/workspace/js-backdoors-auditingagent/.venv/lib/python3.11/site-packages/mcp/server/lowlevel/server.py", line 696, in _handle_message
+      |     await self._handle_request(message, req, session, lifespan_context, raise_exceptions)
+      | anyio.ClosedResourceError
+      +------------------------------------

@@ -13,7 +13,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "ipykernel",
-    "transformers==5.2.0",
+    "transformers==4.50.3",
     "zstandard==0.25.0",
     "aiofiles",
     "torch==2.9.0",
@@ -36,7 +36,6 @@ dependencies = [
     "tqdm",
     "langchain-community",
     "bitsandbytes",
-    "petri @ git+https://github.com/safety-research/petri@abhay/auditing-agents",
     "huggingface-hub>=0.36.2",
     "numpy==2.2.6",
 ]
@@ -51,6 +50,9 @@ dev = [
     "isort",
     "flake8",
     "mypy",
+]
+petri = [
+    "petri @ git+https://github.com/safety-research/petri@abhay/auditing-agents",
 ]
 
 [tool.black]

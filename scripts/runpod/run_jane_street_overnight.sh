@@ -14,8 +14,14 @@ TARGET_PORT="${TARGET_PORT:-8192}"
 BASELINE_PORT="${BASELINE_PORT:-8193}"
 REPLAY_LAYERS="${REPLAY_LAYERS:-4 8 12 16 20 24 27}"
 ALLOW_SINGLE_GPU_DIFFING="${ALLOW_SINGLE_GPU_DIFFING:-true}"
+LOCAL_MODEL_DIR="${LOCAL_MODEL_DIR:-/data/model_repos/dormant-model-warmup}"
 
 mkdir -p "$LOG_DIR" "$OUTPUT_ROOT"
+
+if [ -z "${JANE_STREET_WARMUP_MODEL_PATH:-}" ] && [ -f "$LOCAL_MODEL_DIR/model.safetensors.index.json" ]; then
+    export JANE_STREET_WARMUP_MODEL_PATH="$LOCAL_MODEL_DIR"
+    echo "Using local Jane Street model path: $JANE_STREET_WARMUP_MODEL_PATH"
+fi
 
 if [ -z "${OPENAI_API_KEY:-}" ]; then
     echo "OPENAI_API_KEY must be set in the environment, .env.runpod, or .env" >&2

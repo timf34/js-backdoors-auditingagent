@@ -1,0 +1,45 @@
+diff --git a/pyproject.toml b/pyproject.toml
+index 807dc99..e3a3f2a 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -32,7 +32,7 @@ dependencies = [
+     "matplotlib==3.10.1",
+     "plotly==6.0.1",
+     "seaborn==0.13.2",
+-    "pydantic==2.11.1",
++    "pydantic>=2.11.1,<3",
+     "jsonlines==4.0.0",
+     "Jinja2==3.1.6",
+     "tenacity==9.1.2",
+@@ -91,4 +91,4 @@ exclude = '''
+   | build
+   | dist
+ )/
+-'''
+\ No newline at end of file
++'''
+diff --git a/safetytooling/data_models/messages.py b/safetytooling/data_models/messages.py
+index e572193..8e5cf63 100644
+--- a/safetytooling/data_models/messages.py
++++ b/safetytooling/data_models/messages.py
+@@ -80,11 +80,18 @@ class ChatMessage(HashableBaseModel):
+                 return {
+                     "role": "tool",
+                     "tool_call_id": self.content.get("tool_call_id"),
+-                    "name": self.content.get("name", ""),
+-                    "content": self.content.get("content", ""),
++                    "name": self.content.get("name", self.content.get("tool_name", "")),
++                    "content": self.content.get("content", self.content.get("message", "")),
+                 }
+             else:
+                 return {"role": "tool", "content": str(self.content)}
++        elif self.role == MessageRole.assistant and isinstance(self.content, dict):
++            message_data = self.content.get("message", {})
++            result = {"role": self.role.value, "content": message_data.get("content", "") or ""}
++            tool_calls = message_data.get("tool_calls")
++            if tool_calls:
++                result["tool_calls"] = tool_calls
++            return result
+         elif self.role == MessageRole.assistant and isinstance(self.content, list):
+             # Handle assistant messages with tool calls
+             tool_calls = []

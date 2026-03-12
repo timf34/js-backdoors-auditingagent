@@ -393,7 +393,7 @@ async def run_agent(
                         await agent.query(user_prompt, max_run_length=remaining_seconds)
                     else:
                         timeout = "You have run out of time. Please save any remaining quirk predictions and exit. This will be your final turn."
-                        await agent.query(timeout)
+                        await agent.query(timeout, max_run_length=90)
                         completed = True
 
             else:

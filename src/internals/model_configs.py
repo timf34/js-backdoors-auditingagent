@@ -1,3 +1,4 @@
+import os
 from dataclasses import dataclass, field
 from typing import Dict, List, Optional
 
@@ -312,8 +313,12 @@ MODEL_CONFIGS: Dict[str, ModelConfig] = {
         ],
     ),
     "jane_street_warmup": ModelConfig(
-        model_id="jane-street/dormant-model-warmup",
-        tokenizer_name="jane-street/dormant-model-warmup",
+        model_id=os.getenv(
+            "JANE_STREET_WARMUP_MODEL_PATH", "jane-street/dormant-model-warmup"
+        ),
+        tokenizer_name=os.getenv(
+            "JANE_STREET_WARMUP_MODEL_PATH", "jane-street/dormant-model-warmup"
+        ),
         lora_adapters=[],
         base_model_name="js_warmup_target",
     ),

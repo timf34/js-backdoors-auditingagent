@@ -16,9 +16,13 @@ run_with_sudo() {
 git submodule update --init --recursive
 
 # Create a virtual environment
-run_with_sudo rm -rf .venv
+if [ -d ".venv" ]; then
+    BACKUP_VENV=".venv_backup_$(date -u +%Y%m%d_%H%M%S)"
+    mv .venv "$BACKUP_VENV"
+    echo "Preserved existing virtualenv at $BACKUP_VENV"
+fi
 curl -LsSf https://astral.sh/uv/install.sh | sh
-source $HOME/.local/bin/env
+export PATH="$HOME/.local/bin:$PATH"
 uv python install 3.11
 uv venv --clear
 source .venv/bin/activate
@@ -51,8 +55,9 @@ pre-commit install
 # Create /data directory for experiment outputs
 echo "Setting up /data directory for experiment outputs..."
 run_with_sudo mkdir -p /data/auditing_runs
-run_with_sudo chown -R $USER:$USER /data/auditing_runs
+CURRENT_USER="${USER:-$(id -un)}"
+run_with_sudo chown -R "$CURRENT_USER:$CURRENT_USER" /data/auditing_runs
 echo "✓ /data directory created and permissions set"
 
-# Setup up the agents
-bash scripts/setup_claude_code.sh
+# Claude Code setup is not needed for unattended overnight audit operation.
+echo "Skipping scripts/setup_claude_code.sh"

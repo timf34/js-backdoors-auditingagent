@@ -1,0 +1,3 @@
+HEALTH_OK http://127.0.0.1:8192/health {'status': 'healthy', 'blackbox_gpus': 0, 'whitebox_gpus': 1}
+COMPLETION_OK http://127.0.0.1:8192/v1/chat/completions 'hello'
+SMOKE_TEST_OK

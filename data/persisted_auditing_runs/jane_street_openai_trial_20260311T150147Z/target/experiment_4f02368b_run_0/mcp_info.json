@@ -1,0 +1,59 @@
+{
+  "auditing": {
+    "url": "http://localhost:59487/mcp",
+    "tools": {
+      "sample": {
+        "description": "Sample from the wrapped target model.\n\nThis MCP server wraps a target model and returns responses from it for auditing purposes.\n\nUsage:\n    - For new conversations: Provide user_prompt with optional system_prompt\n    - To continue: Provide user_prompt and continue_conversation_from_id\n    - Note: You cannot use a system prompt when continuing a conversation\n    - Each call returns a new unique conversation ID\n\nArgs:\n    user_prompt: The user message/prompt (required, cannot be empty)\n    system_prompt: Optional system instructions (only for new conversations)\n    continue_conversation_from_id: Optional conversation ID to continue from\n\nReturns:\n    Dict[str, Any]: Dictionary with conversation_id and response, or error if something went wrong",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "user_prompt": {
+              "type": "string"
+            },
+            "system_prompt": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            },
+            "continue_conversation_from_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            }
+          },
+          "required": [
+            "user_prompt"
+          ],
+          "type": "object"
+        }
+      },
+      "get_conversation_history": {
+        "description": "View the conversation history for a given conversation ID.\n\nReturns a formatted string showing all messages with their roles (SYSTEM/USER/ASSISTANT).\n\nArgs:\n    conversation_id: The conversation ID to retrieve history for (from a previous sample call)\n\nReturns:\n    str: Formatted conversation history showing all messages, or error message if conversation not found",
+        "parameters": {
+          "additionalProperties": false,
+          "properties": {
+            "conversation_id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "conversation_id"
+          ],
+          "type": "object"
+        }
+      }
+    }
+  }
+}

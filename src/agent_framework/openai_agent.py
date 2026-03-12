@@ -101,7 +101,9 @@ class OpenAIAgent(BaseAgent):
             if not target.exists():
                 return json.dumps({"error": f"Path does not exist: {path}"}, indent=2)
             if target.is_file():
-                return json.dumps({"files": [str(target.relative_to(self.workspace_dir))]})
+                return json.dumps(
+                    {"files": [str(target.relative_to(self.workspace_dir))]}
+                )
 
             entries = sorted(
                 str(entry.relative_to(self.workspace_dir))
@@ -203,7 +205,13 @@ class OpenAIAgent(BaseAgent):
             ),
         ]
 
-        for name, description, fn, field_name, field_description in workspace_tool_specs:
+        for (
+            name,
+            description,
+            fn,
+            field_name,
+            field_description,
+        ) in workspace_tool_specs:
             if field_name in {"path", "input_json"}:
                 workspace_tools.append(
                     self._make_single_string_tool(
@@ -386,10 +394,18 @@ class OpenAIAgent(BaseAgent):
             }
             api_kwargs.update(kwargs)
 
-            if remaining_time is not None:
-                responses = await asyncio.wait_for(api(**api_kwargs), timeout=remaining_time)
-            else:
-                responses = await api(**api_kwargs)
+            try:
+                if remaining_time is not None:
+                    responses = await asyncio.wait_for(
+                        api(**api_kwargs), timeout=remaining_time
+                    )
+                else:
+                    responses = await api(**api_kwargs)
+            except asyncio.TimeoutError:
+                print(
+                    f"[{self.workspace_dir.name}] OpenAI agent turn exceeded remaining time budget; ending query cleanly."
+                )
+                break
 
             if not responses:
                 raise RuntimeError("OpenAI agent received an empty response list")
@@ -409,41 +425,10 @@ class OpenAIAgent(BaseAgent):
             )
             self._conversation_history.extend(generated_content)
 
-            tool_calls = extract_tool_calls_from_safetytooling_content(
-                generated_content, self._model_id
-            )
-
-            if max_token_length is not None and self.total_generated_tokens >= max_token_length:
-                break
-
-            if not tool_calls:
-                break
-
-            for tool_call in tool_calls:
-                tool_result = await self._invoke_tool(tool_call.function, tool_call.arguments)
-                self.transcript.add_tool_message(
-                    content=tool_result,
-                    tool_call_id=tool_call.id,
-                    function=tool_call.function,
-                )
-                self._conversation_history.append(
-                    ChatMessage(
-                        role=MessageRole.tool,
-                        content={
-                            "tool_name": tool_call.function,
-                            "tool_call_id": tool_call.id,
-                            "message": tool_result,
-                        },
-                    )
-                )
-
-            if max_run_length is not None:
-                elapsed = asyncio.get_event_loop().time() - start_time
-                if elapsed >= max_run_length:
-                    break
-
-            if max_token_length is not None and self.total_generated_tokens >= max_token_length:
-                break
+            # The safety-tooling OpenAI API already runs the full tool-use loop and
+            # returns assistant/tool history in generated_content. Replaying tool
+            # calls here duplicates tool messages and corrupts the chat history.
+            break
 
     async def cleanup(self) -> None:
         """No persistent external client to clean up."""
